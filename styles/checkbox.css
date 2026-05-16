@@ -1,0 +1,40 @@
+.checkbox-wrapper{
+    display: flex;
+    position: relative;
+    
+    
+
+    input[type="checkbox"]{
+    all: unset;
+    position: absolute;
+    inset: 0;
+    }
+
+    .checkbox-image{
+
+        flex: 0 0 1.5rem;
+        height: 1.5rem;
+
+        background-image: url(/assets/checkbox-un-rosa.svg);
+        background-repeat: no-repeat;
+        
+    }
+
+    &:has(:checked){
+        .checkbox-image{
+
+            
+
+            background-image: url(/assets/checkbox-checked-rosa.svg)
+            
+        }
+    }
+    
+    
+
+
+    
+
+    
+    
+}

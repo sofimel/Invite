@@ -1,0 +1,19 @@
+.toggle{
+   
+    display: grid;
+
+
+    .toggle-wrapper{
+        display: flex;
+        border: 1px solid black;
+
+
+        .toggle{
+            display: flex;
+        }
+    }
+}
+input[type="checkbox"]{
+    appearance: auto;
+    
+}

@@ -1,0 +1,59 @@
+form{
+    margin-top: 2rem;
+}
+fieldset{
+    border: none;
+    display: grid;
+    gap: 1.25rem;
+}
+legend{
+    font: var(--logo-sm);
+    margin-bottom: 1rem;
+}
+input, textarea{
+    appearance: none;
+    display: grid;
+    gap: 0.25rem;
+    border-radius: 0.25rem;
+    outline: 0.5px solid var(--pink-background);
+    border: 1px solid transparent;
+    padding: 0.5rem;
+    width: 100%;
+    font: var(--body-sm);
+    
+}
+input:focus, textarea:focus, input[type="date"]:focus-within{
+    outline: .25rem solid var(--rose-background);
+    border-color: var(--rose-background);
+    outline-offset: .1px;
+}
+input[type="date"]{
+    position: relative;
+    &::-webkit-calendar-picker-indicator{
+        display: none;
+        -webkit-appearance: none;
+    }
+} 
+
+.flex{
+    display: flex;
+    gap: 8px;
+
+    div{
+        width: 100%;
+    }
+    
+}
+button{
+    padding: 0.75rem;
+    font-weight: 500;
+    font: var(--body-sm);
+    border: 1px solid var(--pink-background);
+    border-radius: 0.25rem;
+    background-color: white;
+
+}
+fieldset+fieldset{
+    margin-top: 3rem;
+    margin-bottom: 2rem;
+}
